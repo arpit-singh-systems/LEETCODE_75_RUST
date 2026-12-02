@@ -1,9 +1,10 @@
 mod algorithms;
 mod data_structure;
-use algorithms::simple_square_root;
-use algorithms::exp_square_root;
-use algorithms::simple_is_prime;
-use algorithms::round_robin;
+use algorithms::numbers::simple_square_root;
+use algorithms::numbers::exp_square_root;
+use algorithms::numbers::simple_is_prime;
+use algorithms::numbers::round_robin;
+use algorithms::numbers::reverse_number;
 use data_structure::arrays::pivot_index;
 use data_structure::arrays::second_largest_m1;
 use data_structure::arrays::second_largest_m2;
@@ -157,4 +158,11 @@ fn main() {
     // Example: "babad" gives "bab"
     let s = String::from("cbbd");
     longest_palindrome(s);
+
+    /*
+    reverse the integer
+    */
+    let integer_num = 234567;
+    let rev_num = reverse_number(integer_num);
+    println!("number is {:?} and reverse num is {:?}", integer_num, rev_num);
 }
