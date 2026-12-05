@@ -5,6 +5,7 @@ use algorithms::numbers::exp_square_root;
 use algorithms::numbers::simple_is_prime;
 use algorithms::numbers::round_robin;
 use algorithms::numbers::reverse_number;
+use algorithms::numbers::fibonacci;
 use data_structure::arrays::pivot_index;
 use data_structure::arrays::second_largest_m1;
 use data_structure::arrays::second_largest_m2;
@@ -21,6 +22,8 @@ use data_structure::bit_manipulation::two_non_repeating;
 use data_structure::bit_manipulation::missing_duplicate;
 use data_structure::string::longest_substring_non_repeating;
 use data_structure::string::longest_palindrome;
+use std::io;
+use std::io::Read;
 fn main() {
     // square_root.rs: simple_square_root
     // Input:   n = 4
@@ -165,4 +168,13 @@ fn main() {
     let integer_num = 234567;
     let rev_num = reverse_number(integer_num);
     println!("number is {:?} and reverse num is {:?}", integer_num, rev_num);
+
+    /*
+    Iterative fibonacci series
+     */
+    let mut nf = String::new();
+    println!("Enter the number of fibonacci series to print: ");
+    io::stdin().read_line(&mut nf).unwrap();
+    let input_nf: usize = nf.trim().parse().unwrap(); 
+    fibonacci(input_nf);
 }
